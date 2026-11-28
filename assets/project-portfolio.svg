@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#31206F"/><stop offset="1" stop-color="#12172E"/></linearGradient><linearGradient id="a"><stop stop-color="#B7A1FF"/><stop offset="1" stop-color="#56E5D1"/></linearGradient></defs>
+<rect width="720" height="360" rx="22" fill="url(#g)"/><circle cx="565" cy="100" r="150" fill="#7E60FF" opacity=".18"/><path d="M0 290Q180 210 330 285T720 225V360H0Z" fill="#5FE5D4" opacity=".09"/>
+<text x="42" y="48" fill="#BDB3F6" font-family="monospace" font-size="13" letter-spacing="3">01 / PERSONAL BRAND</text>
+<text x="42" y="155" fill="#FFFFFF" font-family="Georgia,serif" font-size="56">The portfolio</text><text x="44" y="198" fill="#B7A1FF" font-family="Arial,sans-serif" font-size="22" font-weight="700">JEFF KABERA GITHARA</text>
+<rect x="42" y="238" width="200" height="42" rx="21" fill="#56E5D1"/><text x="142" y="265" text-anchor="middle" fill="#11172B" font-family="Arial,sans-serif" font-size="14" font-weight="700">NEXT.JS 16  ·  TS</text>
+<g transform="translate(520 65)"><rect x="0" y="0" width="145" height="200" rx="9" fill="#F4F0E7"/><rect x="14" y="15" width="117" height="7" rx="3" fill="#34256E"/><rect x="14" y="38" width="76" height="3" rx="1" fill="#A9A0C8"/><rect x="14" y="61" width="104" height="63" rx="4" fill="#D9D3F2"/><path d="M24 111L50 83L70 101L89 75L109 111Z" fill="#7D65DA"/><rect x="14" y="137" width="88" height="4" rx="2" fill="#7365A8"/><rect x="14" y="151" width="112" height="4" rx="2" fill="#B4AEC8"/><rect x="14" y="165" width="65" height="4" rx="2" fill="#B4AEC8"/></g>
+</svg>
