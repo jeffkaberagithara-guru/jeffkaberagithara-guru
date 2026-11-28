@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#542B24"/><stop offset="1" stop-color="#21192C"/></linearGradient><linearGradient id="a"><stop stop-color="#FFB56F"/><stop offset="1" stop-color="#FF6C70"/></linearGradient></defs>
+<rect width="720" height="360" rx="22" fill="url(#g)"/><path d="M380 260C440 60 565 80 690 150" fill="none" stroke="#FFB56F" stroke-opacity=".22" stroke-width="2" stroke-dasharray="8 9"/><circle cx="572" cy="139" r="110" fill="#FF9469" opacity=".1"/>
+<text x="42" y="48" fill="#FFC18F" font-family="monospace" font-size="13" letter-spacing="3">03 / GLOBAL COMMERCE</text><text x="42" y="153" fill="#FFF9F4" font-family="Georgia,serif" font-size="58">TradeBridge</text><text x="44" y="195" fill="#F4C6AE" font-family="Arial,sans-serif" font-size="20">Global sourcing. Local confidence.</text>
+<rect x="42" y="238" width="190" height="42" rx="21" fill="#FF9A68"/><text x="137" y="265" text-anchor="middle" fill="#351C20" font-family="Arial,sans-serif" font-size="14" font-weight="700">NEXT.JS  ·  TYPESCRIPT</text>
+<g transform="translate(475 75)" stroke="url(#a)" stroke-width="4" fill="none" stroke-linejoin="round"><path d="M15 70L110 24L205 70L110 116Z"/><path d="M15 70V184L110 235L205 184V70M110 116V235"/><path d="M62 47L157 94M62 94L157 141"/></g>
+<circle cx="675" cy="74" r="10" fill="#FFC36B"/><path d="M416 270L432 254L448 270L432 286Z" fill="#FF6C70"/>
+</svg>
