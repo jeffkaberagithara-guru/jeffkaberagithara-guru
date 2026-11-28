@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./github-profile-banner.svg" alt="Jeff Kabera Githara — Ideas into experience. Creative Engineer." width="100%" />
+  <a href="https://jeffkaberagitharaportfolio.vercel.app" target="_blank" rel="noopener noreferrer" title="Visit Jeff Kabera Githara's portfolio">
+    <img src="./github-profile-banner.svg" alt="Jeff Kabera Githara — Creative Engineer. Click to visit my portfolio." width="100%" />
+  </a>
 </p>
 
 <p align="center">
