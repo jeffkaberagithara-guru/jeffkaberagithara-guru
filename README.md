@@ -78,7 +78,7 @@
       <h3>01 / The personal portfolio</h3>
       An editorial digital home for my work, ideas, engineering journey and creative practice.
       <br/><br/>
-      <a href="https://jeffkaberagitharaportfolio.vercel.app">LIVE EXPERIENCE ↗</a> · <a href="https://github.com/jeffkaberagithara-guru/jeffkaberagitharaportfolio">SOURCE CODE ↗</a>
+      <a href="https://jeffkaberagitharaportfolio.vercel.app">LIVE EXPERIENCE ↗</a> · <a href="https://github.com/jeffkaberagithara-guru/jeffkaberagitharaportfolio">SOURCE CODE ↗</a><br/><img src="https://img.shields.io/github/stars/jeffkaberagithara-guru/jeffkaberagitharaportfolio?style=flat-square&color=8B75FF" alt="Portfolio repository stars" /> <img src="https://img.shields.io/github/last-commit/jeffkaberagithara-guru/jeffkaberagitharaportfolio?style=flat-square&color=42DCC5" alt="Portfolio last commit" />
       <br/>
       <sub>Next.js 16 · React 19 · TypeScript · Tailwind CSS v4</sub>
     </td>
@@ -89,7 +89,7 @@
       <h3>02 / MashiniKa</h3>
       Automotive support, reimagined: a platform concept connecting drivers with rescue, vehicle care and helpful services.
       <br/><br/>
-      <a href="https://github.com/jeffkaberagithara-guru/mashinika">EXPLORE THE BUILD ↗</a>
+      <a href="https://github.com/jeffkaberagithara-guru/mashinika">EXPLORE THE BUILD ↗</a><br/><img src="https://img.shields.io/github/stars/jeffkaberagithara-guru/mashinika?style=flat-square&color=8B75FF" alt="MashiniKa repository stars" /> <img src="https://img.shields.io/github/last-commit/jeffkaberagithara-guru/mashinika?style=flat-square&color=42DCC5" alt="MashiniKa last commit" />
       <br/>
       <sub>Next.js 16 · TypeScript · Supabase · Drizzle ORM</sub>
     </td>
@@ -102,7 +102,7 @@
       <h3>03 / TradeBridge</h3>
       Making global sourcing feel closer: a Kenya-focused importation platform concept built around clarity and confidence.
       <br/><br/>
-      <a href="https://github.com/jeffkaberagithara-guru/tradebridge">EXPLORE THE BUILD ↗</a>
+      <a href="https://github.com/jeffkaberagithara-guru/tradebridge">EXPLORE THE BUILD ↗</a><br/><img src="https://img.shields.io/github/stars/jeffkaberagithara-guru/tradebridge?style=flat-square&color=8B75FF" alt="TradeBridge repository stars" /> <img src="https://img.shields.io/github/last-commit/jeffkaberagithara-guru/tradebridge?style=flat-square&color=42DCC5" alt="TradeBridge last commit" />
       <br/>
       <sub>Next.js · TypeScript · Tailwind CSS · Supabase</sub>
     </td>
@@ -113,7 +113,7 @@
       <h3>04 / Kabera Kin</h3>
       A digital home for animal welfare — adoption, fostering, rescue reporting and community support.
       <br/><br/>
-      <a href="https://github.com/jeffkaberagithara-guru/kabera-kin">EXPLORE THE BUILD ↗</a>
+      <a href="https://github.com/jeffkaberagithara-guru/kabera-kin">EXPLORE THE BUILD ↗</a><br/><img src="https://img.shields.io/github/stars/jeffkaberagithara-guru/kabera-kin?style=flat-square&color=8B75FF" alt="Kabera Kin repository stars" /> <img src="https://img.shields.io/github/last-commit/jeffkaberagithara-guru/kabera-kin?style=flat-square&color=42DCC5" alt="Kabera Kin last commit" />
       <br/>
       <sub>Next.js 15 · React · TypeScript · Tailwind CSS</sub>
     </td>
@@ -124,6 +124,33 @@
   <a href="https://github.com/jeffkaberagithara-guru?tab=repositories">
     <img src="https://img.shields.io/badge/MORE_EXPERIMENTS_&_BUILDS-20243A?style=for-the-badge&logo=github&logoColor=42DCC5" alt="More experiments and builds" />
   </a>
+</p>
+
+---
+
+<h2 align="center">✦  GITHUB IN NUMBERS  ✦</h2>
+
+<p align="center">
+  A live snapshot of my public GitHub activity. The cards refresh automatically; GitHub's own contribution calendar below the README remains the source of truth for daily contributions.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/jeffkaberagithara-guru?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=8B75FF" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/jeffkaberagithara-guru?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&logoColor=white&label=REPOSITORY%20STARS&color=42DCC5" alt="Total repository stars" />
+  <img src="https://img.shields.io/badge/PROFILE-OPEN%20SOURCE%20WORK-FF806F?style=for-the-badge&logo=github&logoColor=white" alt="Open source work" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/jeffkaberagithara-guru">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=jeffkaberagithara-guru&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=8B75FF&icon_color=42DCC5&text_color=E6EDF3" alt="GitHub profile statistics" />
+  </a>
+  <a href="https://github.com/jeffkaberagithara-guru?tab=repositories">
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeffkaberagithara-guru&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FF806F&text_color=E6EDF3" alt="Most used programming languages across public repositories" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Stats cards are provided by GitHub Readme Stats. If a third-party card is temporarily unavailable, use the live <a href="https://github.com/jeffkaberagithara-guru">GitHub profile</a> and <a href="https://github.com/jeffkaberagithara-guru?tab=repositories">repositories</a> pages.</sub>
 </p>
 
 ---
