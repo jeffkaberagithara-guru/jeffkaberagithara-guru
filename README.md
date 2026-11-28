@@ -1,60 +1,184 @@
 <p align="center">
-  <img src="./github-profile-banner.svg" alt="Jeff Kabera Githara — Thoughtful interfaces. Well-engineered systems." width="100%" />
+  <img src="./github-profile-banner.svg" alt="Jeff Kabera Githara — Ideas into experience. Creative Engineer." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://jeffkaberagitharaportfolio.vercel.app"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kabera-githara-21067839b">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:jeffkaberagithara@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://twitter.com/JeffKaberaDev">X</a>
+  <a href="https://jeffkaberagitharaportfolio.vercel.app">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-8B75FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore my portfolio" />
+  </a>
+  <a href="mailto:jeffkaberagithara@gmail.com">
+    <img src="https://img.shields.io/badge/LET'S_BUILD_TOGETHER-42DCC5?style=for-the-badge&logo=minutemailer&logoColor=101426" alt="Let's build together" />
+  </a>
+  <a href="https://www.linkedin.com/in/kabera-githara-21067839b">
+    <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-FF806F?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=jeffkaberagithara-guru&style=flat-square&color=8B75FF&label=PROFILE+VISITS" alt="Profile visits" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/BASED_IN-Nairobi%2C%20Kenya-C4F36C?style=flat-square&labelColor=20243A" alt="Based in Nairobi, Kenya" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/OPEN_TO-Creative%20Collabs-42DCC5?style=flat-square&labelColor=20243A" alt="Open to creative collaborations" />
 </p>
 
 ---
 
-## Profile
+<h2 align="center">✦  HELLO, INTERNET. I'M JEFF.  ✦</h2>
 
-I'm a Nairobi-based full-stack developer who enjoys turning ideas into thoughtful, useful digital products. I work across the stack — from responsive interfaces with **React, Next.js and TypeScript** to the APIs and data layers behind them. I bring product thinking and UI/UX sensibility into my engineering work, with a focus on usability, performance and maintainable code.
+<p align="center">
+  <strong>Full-Stack Developer · Creative Technologist · Digital Product Builder</strong>
+</p>
 
-- **Based in:** Nairobi, Kenya
-- **Focused on:** Full-stack web development, product engineering and interface design
-- **Currently exploring:** Advanced TypeScript, backend architecture and system design
-- **Open to:** Meaningful collaborations and web development opportunities
+<p align="center">
+  I turn ambitious ideas into digital experiences that feel as good as they function.<br/>
+  I love the space where <strong>engineering, visual design, product thinking and a little creative magic</strong> meet.
+</p>
 
-## Selected work
+<p align="center">
+  From expressive frontend experiences to the APIs and data systems behind them,<br/>
+  I care about the details, the craft and the people on the other side of the screen.
+</p>
 
-A few projects that reflect the products and experiences I enjoy building.
-
-| Project | What it is |
-| --- | --- |
-| **[Personal portfolio](https://jeffkaberagitharaportfolio.vercel.app)** · [Source](https://github.com/jeffkaberagithara-guru/jeffkaberagitharaportfolio) | An editorial portfolio documenting my work, engineering practice and journey. Built with Next.js 16, React 19, TypeScript and Tailwind CSS v4. |
-| **[MashiniKa](https://github.com/jeffkaberagithara-guru/mashinika)** | An automotive support platform concept for roadside rescue, vehicle care and related services. Built with Next.js, React, TypeScript, Supabase and Drizzle ORM. |
-| **[TradeBridge](https://github.com/jeffkaberagithara-guru/tradebridge)** | A Kenya-focused global sourcing platform with import-request workflows and landed-cost estimates. Built with Next.js, TypeScript and Supabase. |
-| **[Kabera Kin](https://github.com/jeffkaberagithara-guru/kabera-kin)** | An animal-welfare platform concept for adoption, fostering, rescue reporting and community support. Built with Next.js and TypeScript. |
-| **[PCMF Choir Calendar](https://github.com/jeffkaberagithara-guru/pcmf-choir-calendar)** | A choir calendar project focused on organising schedules and shared activities. |
-
-## Tools I work with
-
-**Frontend**  
-TypeScript · JavaScript · React · Next.js · Tailwind CSS · HTML · CSS
-
-**Backend & data**  
-Node.js · Express · Python · FastAPI · MongoDB · Supabase
-
-**Workflow & design**  
-Git · GitHub · Figma · Vite · Bash
-
-## Find me elsewhere
-
-- **Portfolio:** [jeffkaberagitharaportfolio.vercel.app](https://jeffkaberagitharaportfolio.vercel.app)
-- **LinkedIn:** [linkedin.com/in/kabera-githara-21067839b](https://www.linkedin.com/in/kabera-githara-21067839b)
-- **Email:** [jeffkaberagithara@gmail.com](mailto:jeffkaberagithara@gmail.com)
-- **X:** [@JeffKaberaDev](https://twitter.com/JeffKaberaDev)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ THE DEVELOPER</h3>
+      Building modern web applications with clean architecture, thoughtful interactions and performance in mind.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 THE CREATIVE</h3>
+      Exploring visual storytelling, UI/UX, typography, motion and the details that make products memorable.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 THE PROBLEM-SOLVER</h3>
+      Turning complex ideas into clear, useful and well-structured digital solutions.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌍 THE HUMAN</h3>
+      Nairobi, Kenya · Always learning · Always experimenting · Open to good ideas.
+    </td>
+  </tr>
+</table>
 
 ---
 
+<h2 align="center">✦  SELECTED BUILDS  ✦</h2>
+
+<p align="center">A little showcase of ideas I've been bringing to life. Different problems, different personalities — one love for building.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jeffkaberagitharaportfolio.vercel.app">
+        <img src="./assets/project-portfolio.svg" alt="Personal portfolio project artwork" width="100%" />
+      </a>
+      <h3>01 / The personal portfolio</h3>
+      An editorial digital home for my work, ideas, engineering journey and creative practice.
+      <br/><br/>
+      <a href="https://jeffkaberagitharaportfolio.vercel.app">LIVE EXPERIENCE ↗</a> · <a href="https://github.com/jeffkaberagithara-guru/jeffkaberagitharaportfolio">SOURCE CODE ↗</a>
+      <br/>
+      <sub>Next.js 16 · React 19 · TypeScript · Tailwind CSS v4</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jeffkaberagithara-guru/mashinika">
+        <img src="./assets/project-mashinika.svg" alt="MashiniKa project artwork" width="100%" />
+      </a>
+      <h3>02 / MashiniKa</h3>
+      Automotive support, reimagined: a platform concept connecting drivers with rescue, vehicle care and helpful services.
+      <br/><br/>
+      <a href="https://github.com/jeffkaberagithara-guru/mashinika">EXPLORE THE BUILD ↗</a>
+      <br/>
+      <sub>Next.js 16 · TypeScript · Supabase · Drizzle ORM</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jeffkaberagithara-guru/tradebridge">
+        <img src="./assets/project-tradebridge.svg" alt="TradeBridge project artwork" width="100%" />
+      </a>
+      <h3>03 / TradeBridge</h3>
+      Making global sourcing feel closer: a Kenya-focused importation platform concept built around clarity and confidence.
+      <br/><br/>
+      <a href="https://github.com/jeffkaberagithara-guru/tradebridge">EXPLORE THE BUILD ↗</a>
+      <br/>
+      <sub>Next.js · TypeScript · Tailwind CSS · Supabase</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jeffkaberagithara-guru/kabera-kin">
+        <img src="./assets/project-kaberakin.svg" alt="Kabera Kin project artwork" width="100%" />
+      </a>
+      <h3>04 / Kabera Kin</h3>
+      A digital home for animal welfare — adoption, fostering, rescue reporting and community support.
+      <br/><br/>
+      <a href="https://github.com/jeffkaberagithara-guru/kabera-kin">EXPLORE THE BUILD ↗</a>
+      <br/>
+      <sub>Next.js 15 · React · TypeScript · Tailwind CSS</sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <sub>DESIGN WITH INTENT. ENGINEER WITH CARE.</sub>
+  <a href="https://github.com/jeffkaberagithara-guru?tab=repositories">
+    <img src="https://img.shields.io/badge/MORE_EXPERIMENTS_&_BUILDS-20243A?style=for-the-badge&logo=github&logoColor=42DCC5" alt="More experiments and builds" />
+  </a>
+</p>
+
+---
+
+<h2 align="center">✦  MY CREATIVE TOOLKIT  ✦</h2>
+
+<p align="center">The tools I reach for to imagine, design, build and ship.</p>
+
+<p align="center">
+  <strong>FRONTEND & EXPERIENCE</strong><br/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML and CSS" />
+</p>
+
+<p align="center">
+  <strong>BACKEND & DATA</strong><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb,supabase" alt="Node.js, Express, Python, FastAPI, MongoDB and Supabase" />
+</p>
+
+<p align="center">
+  <strong>DESIGN, WORKFLOW & TOOLS</strong><br/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma, vite,bash,vercel" alt="Git, GitHub, VS Code, Figma, Vite, Bash and Vercel" />
+</p>
+
+---
+
+<h2 align="center">✦  CURRENTLY IN MY WORKSHOP  ✦</h2>
+
+- **Sharpening:** Advanced TypeScript patterns, backend architecture and system design.
+- **Exploring:** Better ways to combine expressive interfaces with reliable engineering.
+- **Creating:** Practical web products, useful tools and distinctive digital experiences.
+- **Always interested in:** Creative collaborations, ambitious ideas and problems worth solving.
+
+---
+
+<h2 align="center">✦  LET'S MAKE SOMETHING GREAT  ✦</h2>
+
+<p align="center">
+  Have an interesting idea, a creative challenge or a project that needs thoughtful engineering?<br/>
+  My inbox is open. Let's turn a good idea into something real.
+</p>
+
+<p align="center">
+  <a href="mailto:jeffkaberagithara@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL_ME-FF806F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" />
+  </a>
+  <a href="https://www.linkedin.com/in/kabera-githara-21067839b">
+    <img src="https://img.shields.io/badge/LINKEDIN-8B75FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://twitter.com/JeffKaberaDev">
+    <img src="https://img.shields.io/badge/FIND_ME_ON_X-42DCC5?style=for-the-badge&logo=x&logoColor=101426" alt="X" />
+  </a>
+</p>
+
+<p align="center">
+  <br/>
+  <strong>MAKE IT USEFUL. MAKE IT BEAUTIFUL. MAKE IT MATTER.</strong><br/>
+  <sub>Designed with curiosity. Built with intention. Shipped with care. — JKG</sub>
 </p>
