@@ -1,32 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
-  <title id="title">Jeff Kabera Githara — JKG</title>
-  <desc id="description">An editorial-style personal banner with the words Thoughtful interfaces. Well-engineered systems.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="440" viewBox="0 0 1400 440" role="img" aria-labelledby="title description">
+  <title id="title">Jeff Kabera Githara — Creative Technologist</title>
+  <desc id="description">A vivid midnight banner with ultraviolet, cyan and lime accents, a JKG monogram and a creative technology message.</desc>
   <defs>
-    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#F5F2E9"/>
-      <stop offset="1" stop-color="#EAE6DB"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B20"/>
+      <stop offset=".52" stop-color="#11152F"/>
+      <stop offset="1" stop-color="#071C2B"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#C9C7BC" stroke-width="0.7" opacity="0.48"/>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7"/>
+      <stop offset=".48" stop-color="#5B7CFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="lime" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D9F99D"/>
+      <stop offset="1" stop-color="#A3E635"/>
+    </linearGradient>
+    <linearGradient id="headline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C4B5FD"/>
+      <stop offset=".55" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#BEF264"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".35" cy=".28" r=".78">
+      <stop offset="0" stop-color="#C084FC" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#6366F1" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity=".04"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#A5B4FC" opacity=".23"/>
     </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="13" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
   </defs>
 
-  <rect width="1200" height="320" fill="url(#paper)"/>
-  <rect width="1200" height="320" fill="url(#grid)"/>
-  <rect x="46" y="42" width="4" height="236" rx="2" fill="#91B65B"/>
+  <rect width="1400" height="440" fill="url(#bg)"/>
+  <rect width="1400" height="440" fill="url(#dots)"/>
+  <circle cx="1110" cy="205" r="235" fill="#7C3AED" opacity=".19" filter="url(#soft)"/>
+  <circle cx="1280" cy="360" r="190" fill="#06B6D4" opacity=".13" filter="url(#soft)"/>
+  <path d="M0 366 C260 300 430 470 690 365 S1120 275 1400 340" fill="none" stroke="#64748B" stroke-width="1" opacity=".19"/>
+  <path d="M0 392 C260 326 430 496 690 391 S1120 301 1400 366" fill="none" stroke="#64748B" stroke-width="1" opacity=".12"/>
 
-  <text x="82" y="72" fill="#596054" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">JEFF KABERA GITHARA  /  JKG</text>
+  <g opacity=".56" fill="none" stroke="url(#neon)">
+    <path d="M840 0 L1060 0 L1400 290" stroke-width="1.2" opacity=".42"/>
+    <path d="M930 0 L1150 0 L1400 215" stroke-width="1" opacity=".27"/>
+    <path d="M1310 0 L1310 440" stroke-width="1" opacity=".18"/>
+  </g>
 
-  <text x="80" y="158" fill="#20251F" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="-1.8">Thoughtful interfaces.</text>
-  <text x="80" y="220" fill="#20251F" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="-1.8">Well-engineered systems.</text>
+  <g transform="translate(76 64)">
+    <rect x="0" y="0" width="8" height="8" rx="2" fill="#A3E635"/>
+    <text x="22" y="9" fill="#C4B5FD" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">JEFF KABERA GITHARA</text>
+    <text x="0" y="49" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" letter-spacing="2.8">CODE  ×  DESIGN  ×  PRODUCT</text>
+  </g>
 
-  <text x="84" y="266" fill="#697064" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.1">FULL-STACK DEVELOPER  ·  SOFTWARE ENGINEER</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="800" letter-spacing="-3">
+    <text x="72" y="190" font-size="67" fill="#F8FAFC">I BUILD DIGITAL</text>
+    <text x="72" y="268" font-size="67" fill="url(#headline)">EXPERIENCES THAT</text>
+    <text x="72" y="346" font-size="67" fill="#F8FAFC">MAKE AN IMPACT.</text>
+  </g>
 
-  <rect x="900" y="42" width="254" height="236" rx="3" fill="#20251F"/>
-  <path d="M900 90H1154M900 230H1154" stroke="#687260" stroke-width="1" opacity=".55"/>
-  <path d="M927 42V278M1127 42V278" stroke="#687260" stroke-width="1" opacity=".28"/>
-  <circle cx="1027" cy="159" r="76" fill="none" stroke="#91B65B" stroke-width="1.5"/>
-  <circle cx="1027" cy="159" r="63" fill="none" stroke="#91B65B" stroke-width=".8" opacity=".45"/>
-  <text x="1027" y="180" text-anchor="middle" fill="#F5F2E9" font-family="Georgia, 'Times New Roman', serif" font-size="62" letter-spacing="-4">JKG</text>
-  <text x="1027" y="258" text-anchor="middle" fill="#C7D0BC" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.4">NAIROBI  /  KENYA</text>
+  <path d="M76 373 H480" stroke="url(#neon)" stroke-width="3" stroke-linecap="round"/>
+  <text x="76" y="407" fill="#A5B4FC" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2.2">FULL-STACK DEVELOPER  ·  CREATIVE TECHNOLOGIST</text>
+
+  <g transform="translate(1080 220)">
+    <circle r="145" fill="url(#orb)" opacity=".6"/>
+    <circle r="130" fill="none" stroke="url(#neon)" stroke-width="1.5" opacity=".82"/>
+    <circle r="112" fill="none" stroke="#A5B4FC" stroke-width="1" stroke-dasharray="3 10" opacity=".56"/>
+    <circle r="90" fill="#10152D" stroke="#64748B" stroke-opacity=".5"/>
+    <circle r="82" fill="none" stroke="url(#headline)" stroke-width="2" opacity=".88" filter="url(#glow)"/>
+    <path d="M-112 -48 C-42 -130 64 -125 120 -40" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-120 58 C-54 132 55 134 116 57" fill="none" stroke="#A3E635" stroke-width="2" stroke-linecap="round"/>
+    <text x="0" y="17" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" letter-spacing="-7">JKG</text>
+    <circle cx="115" cy="-43" r="7" fill="#A3E635" filter="url(#glow)"/>
+    <circle cx="-112" cy="56" r="6" fill="#22D3EE" filter="url(#glow)"/>
+    <circle cx="14" cy="-132" r="5" fill="#C084FC" filter="url(#glow)"/>
+  </g>
+
+  <g transform="translate(930 395)">
+    <rect x="0" y="-20" width="380" height="34" rx="17" fill="#151B37" stroke="#6674A8" stroke-opacity=".48"/>
+    <circle cx="19" cy="-3" r="4" fill="#A3E635"/>
+    <text x="34" y="1" fill="#CBD5E1" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.6">NAIROBI, KENYA</text>
+    <text x="365" y="1" text-anchor="end" fill="#67E8F9" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.3">OPEN TO COLLABORATION</text>
+  </g>
 </svg>
