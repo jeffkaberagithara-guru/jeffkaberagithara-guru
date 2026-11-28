@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360">
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0C3B4C"/><stop offset="1" stop-color="#10172B"/></linearGradient><linearGradient id="a"><stop stop-color="#39E6D1"/><stop offset="1" stop-color="#A7F36B"/></linearGradient></defs>
+<rect width="720" height="360" rx="22" fill="url(#g)"/><circle cx="545" cy="170" r="160" fill="none" stroke="#4BE6D3" stroke-opacity=".16" stroke-width="2"/><circle cx="545" cy="170" r="115" fill="none" stroke="#4BE6D3" stroke-opacity=".18" stroke-width="2"/><circle cx="545" cy="170" r="70" fill="none" stroke="#4BE6D3" stroke-opacity=".2" stroke-width="2"/>
+<text x="42" y="48" fill="#7BEADC" font-family="monospace" font-size="13" letter-spacing="3">02 / MOBILITY TECH</text><text x="42" y="153" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="60" font-weight="800">MashiniKa</text><text x="44" y="195" fill="#B5D8D8" font-family="Arial,sans-serif" font-size="20">Your car. Our expertise.</text>
+<rect x="42" y="238" width="190" height="42" rx="21" fill="#49E2CE"/><text x="137" y="265" text-anchor="middle" fill="#0A2630" font-family="Arial,sans-serif" font-size="14" font-weight="700">NEXT.JS  ·  SUPABASE</text>
+<g transform="translate(430 100)" fill="none" stroke="url(#a)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 118L35 76Q40 60 58 60H172Q190 60 197 77L210 118V148H22Z"/><path d="M51 78H184L169 107H42Z"/><circle cx="64" cy="148" r="18" fill="#132D3B"/><circle cx="169" cy="148" r="18" fill="#132D3B"/><path d="M88 24L110 2L132 24M110 2V48"/></g>
+<circle cx="650" cy="71" r="12" fill="#A7F36B"/><circle cx="382" cy="285" r="7" fill="#FF836F"/>
+</svg>
