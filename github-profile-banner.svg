@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Jeff Kabera Githara — JKG</title>
+  <desc id="description">An editorial-style personal banner with the words Thoughtful interfaces. Well-engineered systems.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F5F2E9"/>
+      <stop offset="1" stop-color="#EAE6DB"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#C9C7BC" stroke-width="0.7" opacity="0.48"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#paper)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect x="46" y="42" width="4" height="236" rx="2" fill="#91B65B"/>
+
+  <text x="82" y="72" fill="#596054" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3.2">JEFF KABERA GITHARA  /  JKG</text>
+
+  <text x="80" y="158" fill="#20251F" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="-1.8">Thoughtful interfaces.</text>
+  <text x="80" y="220" fill="#20251F" font-family="Georgia, 'Times New Roman', serif" font-size="58" letter-spacing="-1.8">Well-engineered systems.</text>
+
+  <text x="84" y="266" fill="#697064" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.1">FULL-STACK DEVELOPER  ·  SOFTWARE ENGINEER</text>
+
+  <rect x="900" y="42" width="254" height="236" rx="3" fill="#20251F"/>
+  <path d="M900 90H1154M900 230H1154" stroke="#687260" stroke-width="1" opacity=".55"/>
+  <path d="M927 42V278M1127 42V278" stroke="#687260" stroke-width="1" opacity=".28"/>
+  <circle cx="1027" cy="159" r="76" fill="none" stroke="#91B65B" stroke-width="1.5"/>
+  <circle cx="1027" cy="159" r="63" fill="none" stroke="#91B65B" stroke-width=".8" opacity=".45"/>
+  <text x="1027" y="180" text-anchor="middle" fill="#F5F2E9" font-family="Georgia, 'Times New Roman', serif" font-size="62" letter-spacing="-4">JKG</text>
+  <text x="1027" y="258" text-anchor="middle" fill="#C7D0BC" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.4">NAIROBI  /  KENYA</text>
+</svg>
