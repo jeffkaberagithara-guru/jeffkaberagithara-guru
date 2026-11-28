@@ -144,7 +144,7 @@
 
 <p align="center">
   <strong>DESIGN, WORKFLOW & TOOLS</strong><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma, vite,bash,vercel" alt="Git, GitHub, VS Code, Figma, Vite, Bash and Vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vite,bash,vercel" alt="Git, GitHub, VS Code, Figma, Vite, Bash and Vercel" />
 </p>
 
 ---
