@@ -19,7 +19,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: profile-maintenance
+  group: profile-maintenance-final
   cancel-in-progress: true
 
 jobs:
