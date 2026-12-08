@@ -163,19 +163,52 @@ A selection of products and experiences that show the range of problems I enjoy 
 
 ---
 
-## Toolkit
+## 🧰 The Toolkit
 
-A practical toolkit for moving from first idea to finished experience.
+<p align="center">
+  <i>From the first sketch to the final deployment — these are the tools I use to bring ideas to life.</i>
+</p>
 
-| Area | Technologies and tools |
-|:--|:--|
-| **Frontend** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS |
-| **Backend & APIs** | Node.js, Express.js, Python, FastAPI, Flask |
-| **Data** | MongoDB, Supabase |
-| **Design & UX** | Figma, Adobe Photoshop, Adobe Illustrator |
-| **Workflow & delivery** | Git, GitHub, VS Code, Vite, Render, Bash, Ubuntu |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎨 Frontend &amp; Interfaces</h3>
+      <code>TypeScript</code> <code>JavaScript</code><br/>
+      <code>React</code> <code>Next.js</code><br/>
+      <code>Tailwind CSS</code> <code>HTML</code> <code>CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Backend &amp; APIs</h3>
+      <code>Node.js</code> <code>Express.js</code><br/>
+      <code>Python</code> <code>FastAPI</code><br/>
+      <code>Flask</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🗄️ Data &amp; Storage</h3>
+      <code>MongoDB</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✏️ Design &amp; Experience</h3>
+      <code>Figma</code><br/>
+      <code>Adobe Photoshop</code><br/>
+      <code>Adobe Illustrator</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🚀 Workflow, Tools &amp; Deployment</h3>
+      <code>Git</code> <code>GitHub</code> <code>VS Code</code>
+      <code>Vite</code> <code>Render</code> <code>Bash</code> <code>Ubuntu</code>
+    </td>
+  </tr>
+</table>
 
----
+<p align="center">
+  <sub>Always learning. Always experimenting. Always building.</sub>
+</p>
+
 
 ## GitHub dashboard
 
