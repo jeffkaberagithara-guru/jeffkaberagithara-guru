@@ -166,41 +166,63 @@ A selection of products and experiences that show the range of problems I enjoy 
 ## 🧰 The Toolkit
 
 <p align="center">
-  <i>From the first sketch to the final deployment — these are the tools I use to bring ideas to life.</i>
+  <i>A creative + engineering toolkit for turning ideas into thoughtful digital experiences.</i>
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🎨 Frontend &amp; Interfaces</h3>
-      <code>TypeScript</code> <code>JavaScript</code><br/>
-      <code>React</code> <code>Next.js</code><br/>
-      <code>Tailwind CSS</code> <code>HTML</code> <code>CSS</code>
+      <p align="left">
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/typescript.svg" alt="TypeScript" width="32" height="32" /> <code>TypeScript</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/javascript.svg" alt="JavaScript" width="32" height="32" /> <code>JavaScript</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/react.svg" alt="React" width="32" height="32" /> <code>React</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/nextjs.svg" alt="Next.js" width="32" height="32" /> <code>Next.js</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/tailwindcss.svg" alt="Tailwind CSS" width="32" height="32" /> <code>Tailwind CSS</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/html5.svg" alt="HTML5" width="32" height="32" /> <code>HTML</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/css3.svg" alt="CSS3" width="32" height="32" /> <code>CSS</code>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>⚙️ Backend &amp; APIs</h3>
-      <code>Node.js</code> <code>Express.js</code><br/>
-      <code>Python</code> <code>FastAPI</code><br/>
-      <code>Flask</code>
+      <p align="left">
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/nodejs.svg" alt="Node.js" width="32" height="32" /> <code>Node.js</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/express.svg" alt="Express.js" width="32" height="32" /> <code>Express.js</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/python.svg" alt="Python" width="32" height="32" /> <code>Python</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/fastapi.svg" alt="FastAPI" width="32" height="32" /> <code>FastAPI</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/flask.svg" alt="Flask" width="32" height="32" /> <code>Flask</code>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🗄️ Data &amp; Storage</h3>
-      <code>MongoDB</code> <code>Supabase</code>
+      <p align="left">
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/mongodb.svg" alt="MongoDB" width="32" height="32" /> <code>MongoDB</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/supabase.svg" alt="Supabase" width="32" height="32" /> <code>Supabase</code>
+      </p>
     </td>
     <td width="50%" valign="top">
       <h3>✏️ Design &amp; Experience</h3>
-      <code>Figma</code><br/>
-      <code>Adobe Photoshop</code><br/>
-      <code>Adobe Illustrator</code>
+      <p align="left">
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/figma.svg" alt="Figma" width="32" height="32" /> <code>Figma</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/photoshop.svg" alt="Adobe Photoshop" width="32" height="32" /> <code>Photoshop</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/illustrator.svg" alt="Adobe Illustrator" width="32" height="32" /> <code>Illustrator</code>
+      </p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3>🚀 Workflow, Tools &amp; Deployment</h3>
-      <code>Git</code> <code>GitHub</code> <code>VS Code</code>
-      <code>Vite</code> <code>Render</code> <code>Bash</code> <code>Ubuntu</code>
+      <p align="left">
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/git.svg" alt="Git" width="32" height="32" /> <code>Git</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/github.svg" alt="GitHub" width="32" height="32" /> <code>GitHub</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/vscode.svg" alt="Visual Studio Code" width="32" height="32" /> <code>VS Code</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/vite.svg" alt="Vite" width="32" height="32" /> <code>Vite</code><br/>
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/render.svg" alt="Render" width="32" height="32" /> <code>Render</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/bash.svg" alt="Bash" width="32" height="32" /> <code>Bash</code> &nbsp;
+        <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/toolkit/ubuntu.svg" alt="Ubuntu" width="32" height="32" /> <code>Ubuntu</code>
+      </p>
     </td>
   </tr>
 </table>
@@ -208,6 +230,8 @@ A selection of products and experiences that show the range of problems I enjoy 
 <p align="center">
   <sub>Always learning. Always experimenting. Always building.</sub>
 </p>
+
+<sub>Technology marks are stored locally in this repository. Icon credits: Devicon and Simple Icons.</sub>
 
 
 ## GitHub dashboard
