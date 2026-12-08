@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jeff Kabera Githara — GitHub dashboard</title>
+  <desc id="desc">A GitHub profile dashboard. Daily metric refresh is enabled through GitHub Actions.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1022"/><stop offset="1" stop-color="#211638"/></linearGradient>
+    <linearGradient id="headline" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#42DCC5"/><stop offset=".55" stop-color="#A996FF"/><stop offset="1" stop-color="#FF806F"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#background)"/>
+  <circle cx="1110" cy="-8" r="190" fill="#8B75FF" opacity=".08"/>
+  <text x="44" y="46" fill="#B7C0DD" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="3">JKG / GITHUB DASHBOARD</text>
+  <text x="44" y="78" fill="url(#headline)" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="800">A little progress, measured.</text>
+  <g transform="translate(42 100)"><rect width="340" height="132" rx="18" fill="#171E37" stroke="#343B5D"/><rect width="5" height="132" rx="2.5" fill="#8B75FF"/><text x="26" y="34" fill="#A9B2D0" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">PUBLIC REPOSITORIES</text><text x="26" y="89" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="46" font-weight="800">42</text><text x="27" y="114" fill="#8690B0" font-family="Arial,sans-serif" font-size="12">Verified public repository count</text></g>
+  <g transform="translate(430 100)"><rect width="340" height="132" rx="18" fill="#171E37" stroke="#343B5D"/><rect width="5" height="132" rx="2.5" fill="#42DCC5"/><text x="26" y="34" fill="#A9B2D0" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">STARS RECEIVED</text><text x="26" y="89" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="35" font-weight="800">AUTO-SYNC</text><text x="27" y="114" fill="#8690B0" font-family="Arial,sans-serif" font-size="12">Refreshed by GitHub Actions</text></g>
+  <g transform="translate(818 100)"><rect width="340" height="132" rx="18" fill="#171E37" stroke="#343B5D"/><rect width="5" height="132" rx="2.5" fill="#FF806F"/><text x="26" y="34" fill="#A9B2D0" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">FORKS RECEIVED</text><text x="26" y="89" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="35" font-weight="800">AUTO-SYNC</text><text x="27" y="114" fill="#8690B0" font-family="Arial,sans-serif" font-size="12">Refreshed by GitHub Actions</text></g>
+  <text x="44" y="280" fill="#A9B2D0" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.8">PRIMARY LANGUAGES</text>
+  <text x="44" y="315" fill="#D8DDF0" font-family="Arial,sans-serif" font-size="15">TypeScript · JavaScript · Python · HTML · CSS</text>
+  <text x="1154" y="346" text-anchor="end" fill="#707B9F" font-family="monospace" font-size="10">DAILY AUTOMATIC REFRESH ENABLED</text>
+</svg>
