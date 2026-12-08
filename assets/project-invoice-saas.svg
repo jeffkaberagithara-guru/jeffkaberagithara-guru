@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
-<title id="t">Invoice Studio — SaaS project artwork</title>
+<title id="t">Invoice and quotation SaaS project artwork</title>
 <desc id="d">An invoice product visual in midnight blue, violet and mint accents.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#172A56"/><stop offset="1" stop-color="#1D193C"/></linearGradient>
@@ -8,7 +8,7 @@
 <rect width="720" height="360" rx="22" fill="url(#bg)"/>
 <circle cx="565" cy="156" r="160" fill="#9275FF" opacity=".12"/>
 <text x="42" y="48" fill="#BEB1FF" font-family="monospace" font-size="13" letter-spacing="3">06 / PRODUCTIVITY SAAS</text>
-<text x="42" y="150" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="58" font-weight="800">Invoice Studio</text>
+<text x="42" y="150" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="58" font-weight="800">Invoice &amp; Quotes</text>
 <text x="44" y="193" fill="#C3D0E9" font-family="Arial,sans-serif" font-size="19">Quotes, invoices, made clearer.</text>
 <rect x="42" y="238" width="190" height="42" rx="21" fill="#58E0C9"/>
 <text x="137" y="265" text-anchor="middle" fill="#15233F" font-family="Arial,sans-serif" font-size="13" font-weight="700">NEXT.JS · SUPABASE</text>
