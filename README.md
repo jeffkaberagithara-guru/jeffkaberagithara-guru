@@ -1,219 +1,199 @@
+<!--
+  JKG GitHub profile
+  Local PNG artwork and the GitHub dashboard are refreshed by .github/workflows/profile-stats.yml.
+-->
+
 <p align="center">
-  <img src="./github-profile-banner.svg" alt="Jeff Kabera Githara — Ideas into experience. Creative Engineer." width="100%" />
+  <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/github-profile-banner.png" alt="Jeff Kabera Githara — Creative Engineer. Ideas into experience." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://jeffkaberagitharaportfolio.vercel.app">
-    <img src="https://img.shields.io/badge/VISIT_MY_PORTFOLIO-8B75FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit my portfolio" />
-  </a>
-  <a href="mailto:jeffkaberagithara@gmail.com">
-    <img src="https://img.shields.io/badge/LET'S_COLLABORATE-42DCC5?style=for-the-badge&logo=minutemailer&logoColor=101426" alt="Let's collaborate" />
-  </a>
-  <a href="https://www.linkedin.com/in/kabera-githara-21067839b">
-    <img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-FF806F?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
+  <a href="https://jeffkaberagitharaportfolio.vercel.app"><strong>↗ PORTFOLIO</strong></a>
+  &nbsp; ✦ &nbsp;
+  <a href="mailto:jeffkaberagithara@gmail.com"><strong>✉ LET'S TALK</strong></a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/kabera-githara-21067839b"><strong>LINKEDIN</strong></a>
+  &nbsp; ✦ &nbsp;
+  <a href="https://github.com/jeffkaberagithara-guru?tab=repositories"><strong>ALL PROJECTS</strong></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jeffkaberagithara-guru&style=flat-square&color=8B75FF&label=PROFILE+VIEWS" alt="Profile views" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/BASED_IN-Nairobi%2C%20Kenya-C4F36C?style=flat-square&labelColor=20243A" alt="Based in Nairobi, Kenya" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/OPEN_TO-Creative%20Collaborations-42DCC5?style=flat-square&labelColor=20243A" alt="Open to creative collaborations" />
+  <strong>FULL-STACK DEVELOPMENT</strong> &nbsp;·&nbsp;
+  <strong>CREATIVE TECHNOLOGY</strong> &nbsp;·&nbsp;
+  <strong>PRODUCT THINKING</strong>
+  <br/>
+  Nairobi, Kenya &nbsp; / &nbsp; Open to meaningful opportunities and collaborations
 </p>
 
 <p align="center">
-  <a href="#-a-little-about-me">ABOUT</a> &nbsp;✦&nbsp;
-  <a href="#-things-im-building">PROJECTS</a> &nbsp;✦&nbsp;
-  <a href="#-my-toolkit">TOOLKIT</a> &nbsp;✦&nbsp;
-  <a href="#-github-at-a-glance">GITHUB STATS</a> &nbsp;✦&nbsp;
-  <a href="#-lets-create-something">CONTACT</a>
+  <a href="#about">ABOUT</a> &nbsp;·&nbsp;
+  <a href="#featured-work">FEATURED WORK</a> &nbsp;·&nbsp;
+  <a href="#toolkit">TOOLKIT</a> &nbsp;·&nbsp;
+  <a href="#github-dashboard">GITHUB DASHBOARD</a> &nbsp;·&nbsp;
+  <a href="#contact">CONTACT</a>
 </p>
 
 ---
 
-<h2 align="center">✦  A LITTLE ABOUT ME  ✦</h2>
-
-<h3 align="center">Hey, I'm Jeff Kabera Githara 👋</h3>
+## About
 
 <p align="center">
-  <strong>Full-Stack Developer · Creative Technologist · Digital Product Builder</strong>
+  <strong>Hey, I'm Jeff Kabera Githara.</strong><br/>
+  Full-Stack Developer · Creative Technologist · Digital Product Builder
 </p>
 
-<p align="center">
-  I build thoughtful digital products at the intersection of <strong>technology, design and human experience</strong>.
-  I enjoy taking an idea from its first sketch to a working product — shaping the interface, engineering the application and refining the details that make it feel right.
-</p>
+I enjoy the space where **software engineering, visual design and human experience** meet. I like taking ideas from an early sketch to a working product: understanding the problem, shaping the user journey, designing the interface, engineering the application and refining the details.
 
-<p align="center">
-  My approach is simple: make it useful, make it intuitive, and give it a little personality.
-</p>
+My approach is to make digital products useful, intuitive, fast and memorable — not just attractive in a screenshot.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ BUILD</h3>
-      Modern, responsive web applications, practical APIs and maintainable software.
+      <h3>⚡ ENGINEER</h3>
+      Responsive web applications, frontend architecture, APIs, data modelling and maintainable code.
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 DESIGN</h3>
-      Distinctive interfaces, thoughtful layouts, typography, visual systems and motion.
+      <h3>✳ DESIGN-MINDED</h3>
+      UI/UX, layout systems, typography, visual identity, interaction details and motion.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧩 SOLVE</h3>
-      Turning real-world challenges into clear product experiences and useful tools.
+      <h3>⌘ PROBLEM SOLVER</h3>
+      Turning real needs into clear workflows, useful tools and well-considered digital solutions.
     </td>
     <td width="50%" valign="top">
-      <h3>🌍 CONNECT</h3>
-      Nairobi, Kenya · Open to meaningful projects, learning and creative collaboration.
+      <h3>🌍 COLLABORATOR</h3>
+      Nairobi-based. Curious by nature. Open to good people, ambitious ideas and purposeful work.
     </td>
   </tr>
 </table>
 
+<p align="center">
+  <sub>GITHUB ACHIEVEMENTS &nbsp;·&nbsp; PAIR EXTRAORDINAIRE &nbsp;·&nbsp; PULL SHARK</sub>
+</p>
+
 ---
 
-<h2 align="center">✦  THINGS I'M BUILDING  ✦</h2>
+## Featured work
 
-<p align="center">
-  I enjoy giving every product its own character. Here are a few projects that show the range of problems and experiences I like working on.
-</p>
+A selection of products and experiences that show the range of problems I enjoy working on. Each project has its own brief, visual direction and personality.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <p align="center">
         <a href="https://jeffkaberagitharaportfolio.vercel.app">
-          <img src="./assets/project-portfolio.svg" alt="Personal portfolio project artwork" width="100%" />
+          <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/project-portfolio.png" alt="JKG personal portfolio project artwork" width="100%" />
         </a>
       </p>
-      <h3>01 · JKG — Personal Portfolio</h3>
-      An editorial portfolio and digital home for my work, selected projects, engineering journey and creative practice.
-      <p>
-        <a href="https://jeffkaberagitharaportfolio.vercel.app"><strong>LIVE WEBSITE ↗</strong></a> ·
-        <a href="https://github.com/jeffkaberagithara-guru/jeffkaberagitharaportfolio"><strong>SOURCE CODE ↗</strong></a>
-      </p>
-      <p>
-        <img src="https://img.shields.io/github/stars/jeffkaberagithara-guru/jeffkaberagitharaportfolio?style=flat-square&color=8B75FF" alt="Portfolio stars" />
-        <img src="https://img.shields.io/github/last-commit/jeffkaberagithara-guru/jeffkaberagitharaportfolio?style=flat-square&color=42DCC5" alt="Portfolio last commit" />
-      </p>
-      <sub>Next.js · TypeScript · Tailwind CSS · Motion</sub>
+      <h3>01 / JKG — PERSONAL PORTFOLIO</h3>
+      An editorial portfolio presenting my work, selected projects, engineering journey and creative practice.
+      <p><a href="https://jeffkaberagitharaportfolio.vercel.app"><strong>LIVE PORTFOLIO ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/jeffkaberagithara-guru/jeffkaberagitharaportfolio"><strong>SOURCE ↗</strong></a></p>
+      <sub>Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Motion</sub>
     </td>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://github.com/jeffkaberagithara-guru/mashinika">
-          <img src="./assets/project-mashinika.svg" alt="MashiniKa project artwork" width="100%" />
+        <a href="https://github.com/jeffkaberagithara-guru/githara-timber-commerce">
+          <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/project-githara-timber.png" alt="Githara Timber Co. project artwork" width="100%" />
         </a>
       </p>
-      <h3>02 · MashiniKa</h3>
-      An automotive support platform concept focused on making vehicle rescue, care and related services easier to access.
-      <p><a href="https://github.com/jeffkaberagithara-guru/mashinika"><strong>EXPLORE THE PROJECT ↗</strong></a></p>
-      <p>
-        <img src="https://img.shields.io/github/stars/jeffkaberagithara-guru/mashinika?style=flat-square&color=8B75FF" alt="MashiniKa stars" />
-        <img src="https://img.shields.io/github/last-commit/jeffkaberagithara-guru/mashinika?style=flat-square&color=42DCC5" alt="MashiniKa last commit" />
-      </p>
-      <sub>Explore the repository for implementation details.</sub>
+      <h3>02 / GITHARA TIMBER CO.</h3>
+      An art-directed timber and materials storefront showcase with a curated catalogue, product browsing, search and filters.
+      <p><a href="https://github.com/jeffkaberagithara-guru/githara-timber-commerce"><strong>EXPLORE THE SHOWCASE ↗</strong></a></p>
+      <sub>Next.js · TypeScript · Editorial commerce UX</sub><br/>
+      <sub><em>Frontend showcase with illustrative catalogue data; no checkout or real transactions.</em></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://github.com/jeffkaberagithara-guru/tradebridge">
-          <img src="./assets/project-tradebridge.svg" alt="TradeBridge project artwork" width="100%" />
+        <a href="https://mashinika.vercel.app">
+          <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/project-mashinika.png" alt="MashiniKa automotive platform project artwork" width="100%" />
         </a>
       </p>
-      <h3>03 · TradeBridge</h3>
-      A Kenya-focused global sourcing and importation platform concept built around clarity, trust and a smoother procurement journey.
-      <p><a href="https://github.com/jeffkaberagithara-guru/tradebridge"><strong>EXPLORE THE PROJECT ↗</strong></a></p>
-      <p>
-        <img src="https://img.shields.io/github/stars/jeffkaberagithara-guru/tradebridge?style=flat-square&color=8B75FF" alt="TradeBridge stars" />
-        <img src="https://img.shields.io/github/last-commit/jeffkaberagithara-guru/tradebridge?style=flat-square&color=42DCC5" alt="TradeBridge last commit" />
-      </p>
-      <sub>Explore the repository for implementation details.</sub>
+      <h3>03 / MASHINIKA</h3>
+      An automotive support platform for roadside rescue, vehicle care, inspections, repairs and service workflows.
+      <p><a href="https://mashinika.vercel.app"><strong>OPEN DEMO ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/jeffkaberagithara-guru/mashinika"><strong>SOURCE ↗</strong></a></p>
+      <sub>Next.js 16 · React 19 · TypeScript · Supabase · Drizzle ORM</sub>
     </td>
     <td width="50%" valign="top">
       <p align="center">
-        <a href="https://github.com/jeffkaberagithara-guru/kabera-kin">
-          <img src="./assets/project-kaberakin.svg" alt="Kabera Kin project artwork" width="100%" />
+        <a href="https://tradebridge-gamma.vercel.app">
+          <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/project-tradebridge.png" alt="TradeBridge international sourcing project artwork" width="100%" />
         </a>
       </p>
-      <h3>04 · Kabera Kin</h3>
-      An animal welfare platform concept centred on adoption, fostering, rescue reporting and community support.
-      <p><a href="https://github.com/jeffkaberagithara-guru/kabera-kin"><strong>EXPLORE THE PROJECT ↗</strong></a></p>
-      <p>
-        <img src="https://img.shields.io/github/stars/jeffkaberagithara-guru/kabera-kin?style=flat-square&color=8B75FF" alt="Kabera Kin stars" />
-        <img src="https://img.shields.io/github/last-commit/jeffkaberagithara-guru/kabera-kin?style=flat-square&color=42DCC5" alt="Kabera Kin last commit" />
+      <h3>04 / TRADEBRIDGE</h3>
+      A Kenya-focused global sourcing concept with import-request workflows, sourcing guidance and landed-cost estimates.
+      <p><a href="https://tradebridge-gamma.vercel.app"><strong>OPEN DEMO ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/jeffkaberagithara-guru/tradebridge"><strong>SOURCE ↗</strong></a></p>
+      <sub>Next.js 15 · TypeScript · Tailwind CSS · Supabase (optional)</sub><br/>
+      <sub><em>Prototype note: demo-mode requests are shared, not private.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://kabera-kin.vercel.app">
+          <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/project-kaberakin.png" alt="Kabera Kin animal welfare project artwork" width="100%" />
+        </a>
       </p>
-      <sub>Explore the repository for implementation details.</sub>
+      <h3>05 / KABERA KIN</h3>
+      An animal-welfare platform concept for adoption, fostering, rescue reporting, field notes and community support.
+      <p><a href="https://kabera-kin.vercel.app"><strong>OPEN PREVIEW ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/jeffkaberagithara-guru/kabera-kin"><strong>SOURCE ↗</strong></a></p>
+      <sub>Next.js 15 · React · TypeScript · Tailwind CSS</sub><br/>
+      <sub><em>Some forms are frontend demonstrations until connected to a backend.</em></sub>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center">
+        <a href="https://jeff-invoice-app.vercel.app">
+          <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/project-invoice-saas.png" alt="Invoice Studio SaaS project artwork" width="100%" />
+        </a>
+      </p>
+      <h3>06 / INVOICE STUDIO</h3>
+      An invoice and quotation generator SaaS project focused on making everyday business paperwork easier.
+      <p><a href="https://jeff-invoice-app.vercel.app"><strong>OPEN APP ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/jeffkaberagithara-guru/invoice-saas"><strong>SOURCE ↗</strong></a></p>
+      <sub>Next.js 15 · TypeScript · Supabase</sub>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <a href="https://github.com/jeffkaberagithara-guru?tab=repositories">
-    <img src="https://img.shields.io/badge/BROWSE_ALL_PUBLIC_REPOSITORIES-20243A?style=for-the-badge&logo=github&logoColor=42DCC5" alt="Browse all public repositories" />
-  </a>
+  <a href="https://github.com/jeffkaberagithara-guru?tab=repositories"><strong>DISCOVER ALL PUBLIC REPOSITORIES ↗</strong></a>
 </p>
 
 ---
 
-<h2 align="center">✦  MY TOOLKIT  ✦</h2>
+## Toolkit
 
-<p align="center">Technologies and tools I use across the design-to-development process.</p>
+A practical toolkit for moving from first idea to finished experience.
 
-<table>
-  <tr>
-    <td width="28%" valign="middle"><strong>FRONTEND</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML and CSS" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>BACKEND & DATA</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi,mongodb,supabase" alt="Node.js, Express, Python, FastAPI, MongoDB and Supabase" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><strong>DESIGN & TOOLS</strong></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=figma,git,github,vscode,vite,bash,vercel" alt="Figma, Git, GitHub, VS Code, Vite, Bash and Vercel" />
-    </td>
-  </tr>
-</table>
+| Area | Technologies and tools |
+|:--|:--|
+| **Frontend** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS |
+| **Backend & APIs** | Node.js, Express.js, Python, FastAPI, Flask |
+| **Data** | MongoDB, Supabase |
+| **Design & UX** | Figma, Adobe Photoshop, Adobe Illustrator |
+| **Workflow & delivery** | Git, GitHub, VS Code, Vite, Render, Bash, Ubuntu |
 
 ---
 
-<h2 align="center">✦  GITHUB AT A GLANCE  ✦</h2>
+## GitHub dashboard
+
+A compact, automatically refreshed snapshot of my public repositories. Repository, star, fork and primary-language figures are generated from GitHub's public repository API. GitHub's native contribution graph below this README remains the source for contribution activity.
 
 <p align="center">
-  A live look at my public GitHub profile and language distribution. These cards are generated by a community service and may occasionally be unavailable.
+  <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/stats/profile-dashboard.png" alt="JKG GitHub dashboard with public repository, star, fork and primary-language metrics. Updated daily by GitHub Actions." width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/jeffkaberagithara-guru?style=for-the-badge&logo=github&logoColor=white&label=FOLLOWERS&color=8B75FF" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/jeffkaberagithara-guru?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&logoColor=white&label=REPOSITORY%20STARS&color=42DCC5" alt="Repository stars" />
-  <img src="https://img.shields.io/github/repos/jeffkaberagithara-guru?style=for-the-badge&logo=github&logoColor=white&label=PUBLIC%20REPOSITORIES&color=FF806F" alt="Public repositories" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jeffkaberagithara-guru&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=8B75FF&icon_color=42DCC5&text_color=E6EDF3" alt="GitHub profile statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeffkaberagithara-guru&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=FF806F&text_color=E6EDF3" alt="Most used languages in public repositories" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=jeffkaberagithara-guru&hide_border=true&background=0D1117&ring=8B75FF&fire=FF806F&currStreakLabel=42DCC5&sideLabels=E6EDF3&dates=9AA4B2" alt="GitHub contribution streak statistics" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/jeffkaberagithara-guru?tab=repositories">Explore repositories</a> ·
-  <a href="https://github.com/jeffkaberagithara-guru?tab=overview">View contribution activity</a>
+  <a href="https://github.com/jeffkaberagithara-guru?tab=overview">VIEW CONTRIBUTION GRAPH ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/jeffkaberagithara-guru?tab=repositories">BROWSE REPOSITORIES ↗</a>
 </p>
 
 ---
 
-<h2 align="center">✦  WHAT'S HAPPENING IN MY WORKSHOP  ✦</h2>
+## Currently in the workshop
 
 <table>
   <tr>
@@ -223,45 +203,36 @@
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ BUILDING</h3>
-      Practical web products with thoughtful user experiences and reliable foundations.
+      Practical web products with clear user journeys, thoughtful interfaces and dependable foundations.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🔭 EXPLORING</h3>
-      The intersection of creative development, interaction design and emerging technology.
+      Creative development, interaction design, AI-assisted workflows and emerging web technology.
     </td>
     <td width="50%" valign="top">
       <h3>🤝 OPEN TO</h3>
-      Interesting collaborations, purposeful projects and conversations with fellow builders.
+      Junior and entry-level opportunities, freelance projects, collaborations and conversations with fellow builders.
     </td>
   </tr>
 </table>
 
 ---
 
-<h2 align="center">✦  LET'S CREATE SOMETHING  ✦</h2>
+## Contact
+
+Have a product idea, a creative challenge or a project that needs thoughtful engineering? I'd be glad to connect.
 
 <p align="center">
-  Have a bold idea, a product to shape, or a challenge that needs both creative thinking and solid engineering?
-  <br/>
-  I'd love to hear about it.
+  <strong><a href="mailto:jeffkaberagithara@gmail.com">EMAIL JEFF ↗</a></strong>
+  &nbsp; ✦ &nbsp;
+  <strong><a href="https://www.linkedin.com/in/kabera-githara-21067839b">CONNECT ON LINKEDIN ↗</a></strong>
+  &nbsp; ✦ &nbsp;
+  <strong><a href="https://github.com/jeffkaberagithara-guru">FOLLOW ON GITHUB ↗</a></strong>
 </p>
 
 <p align="center">
-  <a href="mailto:jeffkaberagithara@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL_JEFF-FF806F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Jeff" />
-  </a>
-  <a href="https://www.linkedin.com/in/kabera-githara-21067839b">
-    <img src="https://img.shields.io/badge/LINKEDIN-8B75FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="https://github.com/jeffkaberagithara-guru">
-    <img src="https://img.shields.io/badge/GITHUB-42DCC5?style=for-the-badge&logo=github&logoColor=101426" alt="GitHub profile" />
-  </a>
-</p>
-
-<p align="center">
-  <br/>
   <strong>MAKE IT USEFUL. MAKE IT BEAUTIFUL. MAKE IT MATTER.</strong>
   <br/>
   <sub>Curiosity in the process. Intention in the details. Impact in the result. — JKG</sub>
