@@ -8,7 +8,7 @@
 </defs>
 <rect width="720" height="360" rx="22" fill="url(#bg)"/>
 <circle cx="570" cy="166" r="185" fill="#C4F36C" opacity=".06"/>
-<text x="42" y="48" fill="#D4B48C" font-family="monospace" font-size="13" letter-spacing="3">05 / MATERIAL & COMMERCE</text>
+<text x="42" y="48" fill="#D4B48C" font-family="monospace" font-size="13" letter-spacing="3">05 / MATERIAL &amp; COMMERCE</text>
 <text x="42" y="142" fill="#FAF3E8" font-family="Georgia,serif" font-size="54">Githara Timber</text>
 <text x="44" y="183" fill="#D6BEA1" font-family="Arial,sans-serif" font-size="18">Materials for things that last.</text>
 <rect x="42" y="238" width="190" height="42" rx="21" fill="#C4F36C"/>
