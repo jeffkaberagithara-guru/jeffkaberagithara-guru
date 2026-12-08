@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-labelledby="t d">
+<title id="t">Githara Timber Co. — The Material Atelier</title>
+<desc id="d">Warm timber-inspired project artwork in deep forest green, walnut and sand tones.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183C34"/><stop offset="1" stop-color="#101D25"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D7A66F"/><stop offset=".55" stop-color="#A86F48"/><stop offset="1" stop-color="#68432F"/></linearGradient>
+  <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><path d="M0 18C22 9 42 28 90 15M0 49C35 37 56 62 90 45M0 78C28 65 58 91 90 75" fill="none" stroke="#F6D7B0" stroke-opacity=".18" stroke-width="2"/></pattern>
+</defs>
+<rect width="720" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="570" cy="166" r="185" fill="#C4F36C" opacity=".06"/>
+<text x="42" y="48" fill="#D4B48C" font-family="monospace" font-size="13" letter-spacing="3">05 / MATERIAL & COMMERCE</text>
+<text x="42" y="142" fill="#FAF3E8" font-family="Georgia,serif" font-size="54">Githara Timber</text>
+<text x="44" y="183" fill="#D6BEA1" font-family="Arial,sans-serif" font-size="18">Materials for things that last.</text>
+<rect x="42" y="238" width="190" height="42" rx="21" fill="#C4F36C"/>
+<text x="137" y="265" text-anchor="middle" fill="#1A342B" font-family="Arial,sans-serif" font-size="13" font-weight="700">NEXT.JS · TYPESCRIPT</text>
+<g transform="translate(465 72)">
+  <rect x="38" y="9" width="167" height="224" rx="9" fill="url(#wood)" transform="rotate(8 121 121)"/>
+  <rect x="38" y="9" width="167" height="224" rx="9" fill="url(#grain)" transform="rotate(8 121 121)"/>
+  <rect x="10" y="34" width="167" height="224" rx="9" fill="url(#wood)" stroke="#E8C59B" stroke-opacity=".5" stroke-width="2" transform="rotate(-8 93 146)"/>
+  <rect x="10" y="34" width="167" height="224" rx="9" fill="url(#grain)" transform="rotate(-8 93 146)"/>
+  <path d="M28 210C70 176 115 228 160 187" fill="none" stroke="#F3D4AC" stroke-opacity=".5" stroke-width="3"/>
+  <circle cx="174" cy="36" r="11" fill="#C4F36C"/>
+</g>
+<text x="42" y="326" fill="#90A99D" font-family="monospace" font-size="10" letter-spacing="2">EDITORIAL STOREFRONT SHOWCASE · NAIROBI, KENYA</text>
+</svg>
