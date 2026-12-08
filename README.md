@@ -149,8 +149,8 @@ A selection of products and experiences that show the range of problems I enjoy 
           <img src="https://raw.githubusercontent.com/jeffkaberagithara-guru/jeffkaberagithara-guru/main/assets/project-invoice-saas.png" alt="Invoice Studio SaaS project artwork" width="100%" />
         </a>
       </p>
-      <h3>06 / INVOICE STUDIO</h3>
-      An invoice and quotation generator SaaS project focused on making everyday business paperwork easier.
+      <h3>06 / INVOICE &amp; QUOTATION BUILDER</h3>
+      An invoice and quotation generator SaaS project designed to make everyday business paperwork easier.
       <p><a href="https://jeff-invoice-app.vercel.app"><strong>OPEN APP ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/jeffkaberagithara-guru/invoice-saas"><strong>SOURCE ↗</strong></a></p>
       <sub>Next.js 15 · TypeScript · Supabase</sub>
     </td>
